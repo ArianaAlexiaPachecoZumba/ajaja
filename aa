@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página oficial de Mathias Aragón, estudiante de Inteligencia Artificial en la Universidad Católica San Pablo.">
+    <meta name="keywords" content="Mathias Aragón, Inteligencia Artificial, Universidad Católica San Pablo, IA">
+    <meta name="author" content="Mathias Aragón">
+
+    <title>Mathias Aragón | Inteligencia Artificial</title>
+</head>
+
+<body>
+
+    <h1>Mathias Aragón</h1>
+
+    <h2>Estudiante de Inteligencia Artificial</h2>
+
+    <p>
+        Hola, mi nombre es Mathias Aragón.
+        Actualmente estudio Inteligencia Artificial en la Universidad Católica San Pablo.
+    </p>
+
+    <h2>Intereses</h2>
+
+    <ul>
+        <li>Inteligencia Artificial</li>
+        <li>Programación</li>
+        <li>Ingeniería Aeronáutica</li>
+        <li>Tecnología</li>
+    </ul>
+
+    <h2>LinkedIn</h2>
+
+    <p>
+        <a href="https://www.linkedin.com/in/santisteban/">
+            Mi perfil de LinkedIn
+        </a>
+    </p>
+
+</body>
+</html>
